@@ -1,0 +1,219 @@
+/* صدقة جارية على روح جدتي عزيزة — صفحة مستقلة */
+@font-face {
+  font-family: 'NotoNaskh';
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url('./noto-naskh.woff2') format('woff2');
+  unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1;
+}
+@font-face {
+  font-family: 'AmiriQuran';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('./amiri-quran.woff2') format('woff2');
+  unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1;
+}
+
+:root {
+  --page: #f7f4ec;
+  --card: #fffdf8;
+  --ink: #26241f;
+  --ink-2: #6f6a5e;
+  --hair: #e4ddcc;
+  --accent: #8a6a3b;
+}
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--page);
+  color: var(--ink);
+  font-family: 'NotoNaskh', -apple-system, 'Segoe UI', Arial, sans-serif;
+  font-size: 17px;
+  line-height: 1.9;
+}
+img { max-width: 100%; }
+a { color: var(--accent); }
+
+.wrap { max-width: 760px; margin: 0 auto; padding: 0 16px 56px; }
+
+.page-title {
+  font-size: clamp(25px, 6.6vw, 36px);
+  line-height: 1.65;
+  text-align: center;
+  margin: 26px 0 6px;
+  font-weight: 700;
+}
+.page-fact {
+  text-align: center;
+  color: var(--accent);
+  font-size: 15px;
+  margin: 0 0 12px;
+}
+.page-intro {
+  text-align: center;
+  color: var(--ink-2);
+  font-size: 16px;
+  margin: 0 auto 18px;
+  max-width: 32em;
+}
+
+.photo {
+  border: 1px solid var(--hair);
+  border-radius: 18px;
+  overflow: hidden;
+  background: #efeade;
+  margin: 0 0 4px;
+}
+.photo img { display: block; width: 100%; height: auto; max-height: 72vh; object-fit: cover; }
+
+.dedication {
+  font-size: clamp(23px, 6.8vw, 33px);
+  line-height: 1.75;
+  text-align: center;
+  margin: 16px 0 2px;
+  font-weight: 600;
+}
+
+section { margin: 34px 0 0; }
+.sec-label {
+  font-size: 13px;
+  color: var(--ink-2);
+  margin: 0 0 2px;
+  letter-spacing: .02em;
+}
+.sec-title {
+  font-size: clamp(19px, 5vw, 23px);
+  font-weight: 700;
+  margin: 0 0 10px;
+}
+p { margin: 0 0 12px; }
+.muted { color: var(--ink-2); font-size: 13px; margin: 10px 0 0; }
+
+.dua-main {
+  font-family: 'AmiriQuran', 'NotoNaskh', serif;
+  font-size: clamp(19px, 5.2vw, 25px);
+  line-height: 2.05;
+  text-align: center;
+  margin: 0;
+}
+
+.card {
+  border: 1px solid var(--hair);
+  border-radius: 16px;
+  background: var(--card);
+  padding: 16px;
+  margin: 0 0 12px;
+}
+.card-title { margin: 0 0 8px; font-size: 15px; font-weight: 700; color: var(--ink-2); }
+.card-text {
+  margin: 0 0 10px;
+  font-family: 'AmiriQuran', 'NotoNaskh', serif;
+  font-size: 19px;
+  line-height: 2;
+}
+.card-foot { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+.card-source { font-size: 12px; color: var(--ink-2); }
+
+audio { width: 100%; height: 44px; direction: ltr; display: block; }
+.dua-audio { flex: 1 1 190px; min-width: 180px; width: auto; }
+
+.search { display: flex; flex-direction: column; gap: 6px; margin: 0 0 12px; }
+.search label { font-size: 12px; color: var(--ink-2); }
+.search input {
+  font-family: inherit;
+  font-size: 16px;
+  min-height: 46px;
+  padding: 10px 12px;
+  width: 100%;
+  color: var(--ink);
+  background: var(--card);
+  border: 1px solid var(--hair);
+  border-radius: 10px;
+}
+
+.list { list-style: none; margin: 0; padding: 0; }
+.row { border-bottom: 1px solid var(--hair); padding: 12px 0; }
+.row-top { display: flex; align-items: baseline; gap: 10px; }
+.row-num {
+  font-size: 12px;
+  color: var(--ink-2);
+  min-width: 2.2em;
+  border: 1px solid var(--hair);
+  border-radius: 999px;
+  text-align: center;
+  padding: 0 6px;
+  line-height: 1.9;
+}
+.row-name { font-size: 19px; font-weight: 600; flex: 1; }
+.row-ayahs { font-size: 12px; color: var(--ink-2); white-space: nowrap; }
+.row-player { display: flex; align-items: center; gap: 10px; margin-top: 8px; }
+.row-player audio { flex: 1; }
+.row-dl {
+  font-size: 13px;
+  text-decoration: none;
+  border: 1px solid var(--hair);
+  border-radius: 999px;
+  padding: 0 14px;
+  line-height: 34px;
+  white-space: nowrap;
+  color: var(--ink-2);
+  background: var(--card);
+}
+.row-dl:hover { color: var(--ink); border-color: var(--accent); }
+.row.is-hidden { display: none; }
+
+details.read {
+  border: 1px solid var(--hair);
+  border-radius: 14px;
+  background: var(--card);
+  padding: 12px 14px;
+  margin: 0 0 10px;
+}
+details.read summary {
+  cursor: pointer;
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 10px;
+  font-size: 18px;
+  font-weight: 600;
+  list-style: none;
+}
+details.read summary::-webkit-details-marker { display: none; }
+details.read summary::after { content: '▾'; color: var(--ink-2); font-size: 14px; }
+details.read[open] summary::after { content: '▴'; }
+.read-meta { font-size: 12px; color: var(--ink-2); font-weight: 400; white-space: nowrap; }
+.quran { margin-top: 10px; }
+.basmala {
+  font-family: 'AmiriQuran', 'NotoNaskh', serif;
+  font-size: 19px;
+  text-align: center;
+  color: var(--ink-2);
+  margin: 0 0 8px;
+}
+.ayahs {
+  font-family: 'AmiriQuran', 'NotoNaskh', serif;
+  font-size: 20px;
+  line-height: 2.15;
+  margin: 0;
+  text-align: justify;
+}
+.ayah-mark { color: var(--accent); font-size: .78em; }
+
+footer {
+  margin: 44px 0 0;
+  padding-top: 18px;
+  border-top: 1px solid var(--hair);
+  text-align: center;
+  color: var(--ink-2);
+  font-size: 15px;
+}
+
+@media (min-width: 640px) {
+  body { font-size: 18px; }
+  .row-name { font-size: 20px; }
+}
