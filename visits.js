@@ -2,7 +2,7 @@
 (function () {
   var API = 'https://abacus.jasoncameron.dev';
   var NS = 'mohamed5566775.github.io';
-  var KEY = 'aziza';
+  var KEY = 'visits';
   var box = document.getElementById('visits');
   var out = document.getElementById('visits-count');
   if (!box || !out || !window.fetch) return;
