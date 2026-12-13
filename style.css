@@ -217,3 +217,16 @@ footer {
   body { font-size: 18px; }
   .row-name { font-size: 20px; }
 }
+
+/* عدّاد الزيارات */
+.visits {
+  margin: 16px 0 0;
+  text-align: center;
+  color: var(--ink-2);
+  font-size: 13px;
+  line-height: 1.8;
+}
+.visits-count {
+  color: var(--accent);
+  font-variant-numeric: tabular-nums;
+}
